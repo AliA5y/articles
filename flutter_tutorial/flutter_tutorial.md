@@ -348,7 +348,7 @@ class MyApp extends StatelessWidget {
 
 Here’s how the tutorial looks in action (single-step dismissable overlay):
 
-<p align="center"> <img src="https://raw.githubusercontent.com/AliA5y/articles/main/flutter_tutorial/flutter_tutorial_article.gif" alt="Flutter Tutorial Overlay Demo" width="400"/> </p>
+<p align="center"> <img src="https://raw.githubusercontent.com/AliA5y/articles/master/flutter_tutorial/flutter_tutorial_article.gif" alt="Flutter Tutorial Overlay Demo" width="400"/> </p>
 
 - Top FAB: shows all three tutorial steps
 - Bottom FAB: shows only the “menu” step, dismissable by tapping anywhere
